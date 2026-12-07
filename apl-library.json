@@ -2,7 +2,7 @@
   "name": "chemeleon_dng",
   "package": "chemeleon-dng",
   "version": "1.0.0",
-  "title": "مكتبة chemeleon_dng — مكتبة chemeleon_dng للغة APL للغة APL",
+  "title": "مكتبة chemeleon_dng للغة APL",
   "description": "مكتبة chemeleon_dng للغة APL. كلمات عربية للغة APL تلف حزمة chemeleon_dng.",
   "entry": "chemeleon_dng_funcs.py",
   "license": "PSF-2.0",
